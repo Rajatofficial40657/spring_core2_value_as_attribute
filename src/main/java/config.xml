@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/context
+	http://www.springframework.org/schema/context/spring-context.xsd">
+
+
+	<!-- this is our beans -->
+	<bean class="com.springcore.Student" name="student1">
+
+
+		<property name="studentId" value="4533" />
+
+
+
+		<property name="studentName" value="Raj" />
+
+
+		<property name="studentAddress" value="Agra" />
+
+
+	</bean>
+	
+	<!-- second bean -->
+	<bean class="com.springcore.Student" name="student2">
+
+
+		<property name="studentId" value="5533" />
+
+
+
+		<property name="studentName" value="Rajat" />
+
+
+		<property name="studentAddress" value="Noida" />
+
+
+
+	</bean>
+	
+
+</beans>
+	
